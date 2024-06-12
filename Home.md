@@ -1,5 +1,7 @@
 OOP PROJECT!
 
 To Do List:
-
-Ayusin yung idk
+- Di ko alam Ano gagawin
+- Maglaro
+- Wag pumasok bukas
+- Ayusin yung UI
